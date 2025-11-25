@@ -7,7 +7,7 @@ rustPlatform.buildRustPackage {
   version = "0.0.1";
   src = ../.;
 
-  cargoHash = "";
+  cargoHash = "sha256-LRk8MkY56R1iFp+iPBkmdkMJDVLjIyqVayL/ZaiH5cY=";
 
   buildInputs = [
   ];
